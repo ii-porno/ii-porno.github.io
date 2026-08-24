@@ -8,4 +8,4 @@ Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&etext&yclid
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://neuro-obzor-18.github.io/sitemap.xml
+Sitemap: https://ii-porno.github.io/sitemap.xml
